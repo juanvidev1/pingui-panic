@@ -2,8 +2,16 @@
   "name": "pingui-panic",
   "type": "module",
   "version": "1.0.4",
-  "description": "",
+  "description": "Global emergency state for Node.js — coordinate incident response across workers, cron jobs, HTTP servers, and alerts",
   "main": "dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juanvidev1/pingui-panic.git"
+  },
+  "homepage": "https://github.com/juanvidev1/pingui-panic#readme",
+  "bugs": {
+    "url": "https://github.com/juanvidev1/pingui-panic/issues"
+  },
   "types": "dist/index.d.ts",
   "files": [
     "dist"
