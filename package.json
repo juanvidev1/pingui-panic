@@ -1,7 +1,7 @@
 {
   "name": "pingui-panic",
   "type": "module",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Global emergency state for Node.js — coordinate incident response across workers, cron jobs, HTTP servers, and alerts",
   "main": "dist/index.js",
   "repository": {
