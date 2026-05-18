@@ -1,4 +1,4 @@
-<picture>
+<!-- <picture>
   <source
     media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/your-org/pingui-panic/main/assets/logo-dark.svg"
@@ -8,9 +8,23 @@
     src="https://raw.githubusercontent.com/your-org/pingui-panic/main/assets/logo-light.svg"
     width="480"
   />
-</picture>
+</picture> -->
 
 # pingui-panic
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/pingui-panic">
+    <img src="https://img.shields.io/npm/v/pingui-panic" alt="npm version">
+  </a>
+  <a href="https://www.npmjs.com/package/pingui-panic">
+    <img src="https://img.shields.io/npm/dm/pingui-panic" alt="npm downloads">
+  </a>
+  <img src="https://img.shields.io/badge/TypeScript-5.0-blue" alt="TypeScript">
+  <a href="https://github.com/juanvidev1/pingui-panic/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/juanvidev1/pingui-panic" alt="MIT license">
+  </a>
+  <img src="https://img.shields.io/badge/dependencies-0-brightgreen" alt="0 dependencies">
+</p>
 
 **A single function to coordinate emergency behavior across your entire Node.js system.**
 

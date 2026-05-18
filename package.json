@@ -22,15 +22,14 @@
   "engines": {
     "node": ">=22"
   },
+  "dependencies": {},
   "devDependencies": {
     "@types/express": "^5.0.6",
     "@types/node": "^25.8.0",
     "typescript": "^6.0.3",
+    "vitest": "^4.1.6",
     "bullmq": "^5.76.9",
     "express": "^5.2.1",
     "node-cron": "^4.2.1"
-  },
-  "dependencies": {
-    "vitest": "^4.1.6"
   }
 }
