@@ -38,7 +38,7 @@ jobs:
         run: pnpm test
 
       - name: Publish
-        run: pnpm publish --provenance --access public
+        run: pnpm publish --provenance --access public --no-git-checks
 
   github-release:
     name: Create GitHub Release
