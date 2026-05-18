@@ -1,7 +1,7 @@
 {
   "name": "pingui-panic",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -15,7 +15,13 @@
     "test": "vitest",
     "prepublishOnly": "pnpm build"
   },
-  "keywords": ["panic", "incident", "emergency", "graceful-shutdown", "resilience"],
+  "keywords": [
+    "panic",
+    "incident",
+    "emergency",
+    "graceful-shutdown",
+    "resilience"
+  ],
   "author": "juanvidev",
   "license": "MIT",
   "packageManager": "pnpm@10.28.1",
